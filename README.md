@@ -165,6 +165,6 @@ No license has been specified for this project. A license should be added before
 
 ## Author
 
-**Saifan Ahmed**
+**Saifan Khalfe**
 
 - GitHub: [@saifan30](https://github.com/saifan30)
