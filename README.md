@@ -1,4 +1,6 @@
-## Tech Stack
+# SQL Data Warehouse Project
+
+# Tech Stack
 
 - **Database / Warehouse:** Microsoft SQL Server
 - **Query Language:** T-SQL
@@ -28,4 +30,4 @@ Consistent naming keeps SQL scripts and layers easy to navigate:
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/saifan30/sql-data-warehouse-project.git](https://github.com/saifan30/sql-data-warehouse-project.git)
+   git clone https://github.com/saifan30/sql-data-warehouse-project.git
