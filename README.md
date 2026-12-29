@@ -4,7 +4,7 @@ A modern SQL Server data warehouse project that demonstrates the Medallion Archi
 
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-T--SQL-CC2927?logo=microsoftsqlserver&logoColor=white)
 ![Architecture](https://img.shields.io/badge/Architecture-Medallion-blue)
-![Status](https://img.shields.io/badge/Status-In%20Development-orange)
+![Status](https://img.shields.io/badge/Status-%20Develope-orange)
 ![License](https://img.shields.io/badge/License-Not%20Specified-lightgrey)
 
 ## Overview
